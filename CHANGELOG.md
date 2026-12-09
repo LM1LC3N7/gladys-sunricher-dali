@@ -10,6 +10,8 @@ the notes of the version's GitHub Release.
 
 ## [Unreleased]
 
+## [0.1.3] - 2026-12-09
+
 ### Changed
 
 - Trademark notice: Sunricher and its logo are trademarks of their respective owner (no logo on the cover: the official site could not be read)
@@ -53,6 +55,7 @@ the notes of the version's GitHub Release.
 - The pairing command runs with Docker logs off, read only, without
   capabilities.
 
-[Unreleased]: https://github.com/LM1LC3N7/gladys-sunricher-dali/compare/v0.1.2...HEAD
+[Unreleased]: https://github.com/LM1LC3N7/gladys-sunricher-dali/compare/v0.1.3...HEAD
+[0.1.3]: https://github.com/LM1LC3N7/gladys-sunricher-dali/compare/v0.1.2...v0.1.3
 [0.1.2]: https://github.com/LM1LC3N7/gladys-sunricher-dali/compare/v0.1.1...v0.1.2
 [0.1.1]: https://github.com/LM1LC3N7/gladys-sunricher-dali/releases/tag/v0.1.1

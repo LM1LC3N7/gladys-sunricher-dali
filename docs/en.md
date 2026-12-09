@@ -6,7 +6,7 @@ built into the gateway: no cloud, no other broker to install.
 
 > **Never tested with a real gateway.** The protocol comes from the
 > PySrDaliGateway library (Sunricher, Apache-2.0), used by Home Assistant.
-> Unofficial, not affiliated with Sunricher.
+> Sunricher and its logo are trademarks of their respective owner. This integration is unofficial, is not affiliated with Sunricher and is not endorsed or sponsored by it.
 
 ## What the integration does
 

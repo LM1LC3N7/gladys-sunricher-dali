@@ -10,6 +10,10 @@ the notes of the version's GitHub Release.
 
 ## [Unreleased]
 
+### Changed
+
+- Trademark notice: Sunricher and its logo are trademarks of their respective owner (no logo on the cover: the official site could not be read)
+
 ## [0.1.2] - 2026-12-03
 
 ### Security

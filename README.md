@@ -5,8 +5,7 @@ External integration for [Gladys Assistant](https://gladysassistant.com):
 **locally**, through the MQTT server built into the gateway. No cloud, no
 other broker.
 
-> **Never tested with a real gateway.** Unofficial, not affiliated with
-> Sunricher.
+> **Never tested with a real gateway.** Sunricher and its logo are trademarks of their respective owner. This integration is unofficial, is not affiliated with Sunricher and is not endorsed or sponsored by it.
 
 - The devices, groups and scenes configured on the gateway, read at every
   connection.

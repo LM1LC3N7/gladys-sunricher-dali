@@ -75,3 +75,7 @@ Changed from PySrDaliGateway:
   gateway restart.
 - The pairing helper is a command run once on the host network, not part of
   the integration.
+
+## Trademarks
+
+Sunricher and its logo are trademarks of their respective owner. This integration is unofficial, is not affiliated with Sunricher and is not endorsed or sponsored by it.

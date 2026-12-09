@@ -6,7 +6,7 @@ intégré à la passerelle : pas de cloud, pas d'autre broker à installer.
 
 > **Jamais testée avec une vraie passerelle.** Le protocole est repris de la
 > bibliothèque PySrDaliGateway (Sunricher, Apache-2.0), utilisée par Home
-> Assistant. Non officiel, sans lien avec Sunricher.
+> Assistant. Sunricher et son logo sont des marques de leur titulaire. Cette intégration est non officielle, sans lien avec Sunricher ni approuvée par Sunricher.
 
 ## Ce que fait l'intégration
 

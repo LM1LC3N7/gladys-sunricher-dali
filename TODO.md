@@ -162,3 +162,4 @@ up to date at the end of every milestone.
   sent" never reached the socket.
 - **Status and Discovery at every `connected`**: the status cache, the
   published devices and transports are forgotten and sent again.
+- Official logo (rule of Louis 2026-12-05): not found. www.sunricher.com serves an expired TLS certificate (WebFetch: certificate has expired), page unreadable, so no logo. Owner not readable: 'their respective owner'.
